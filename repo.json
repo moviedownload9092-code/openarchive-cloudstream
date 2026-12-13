@@ -1,0 +1,8 @@
+{
+  "name": "My CloudStream Repo",
+  "description": "Open Archive — Internet Archive public-domain catalog",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/yourname/your-repo/builds/plugins.json"
+  ]
+}

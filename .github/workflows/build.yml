@@ -1,0 +1,48 @@
+name: Build plugins
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: SDK packages
+        run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
+
+      - name: Build
+        run: |
+          chmod +x gradlew
+          ./gradlew make makePluginsJson --no-daemon
+
+      - name: Collect artifacts
+        run: |
+          mkdir -p build/repo
+          cp build/plugins.json build/repo/
+          find . -mindepth 2 -name "*.cs3" -path "*/build/*" ! -path "./build/repo/*" -exec cp -v {} build/repo/ \;
+          ls -lh build/repo
+
+      - name: Publish to builds branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: builds
+          publish_dir: ./build/repo
+          keep_files: false
