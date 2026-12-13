@@ -1,0 +1,22 @@
+[
+    {
+        "iconUrl": "https://archive.org/favicon.ico",
+        "fileHash": "sha256-cf09b57c0364bc0aede7266043a1638bc8b775292c8c403c6a9c0597aecdc520",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/moviedownload9092-code/openarchive-cloudstream",
+        "fileSize": 28016,
+        "status": 1,
+        "authors": [
+            "yourname"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "OpenArchive",
+        "description": "Internet Archive: public-domain films, classic TV, animation \u2014 paginated, series + subtitles",
+        "url": "https://raw.githubusercontent.com/moviedownload9092-code/openarchive-cloudstream/builds/OpenArchive.cs3",
+        "name": "OpenArchive"
+    }
+]
