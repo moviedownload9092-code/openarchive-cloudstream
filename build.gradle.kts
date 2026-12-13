@@ -41,7 +41,7 @@ subprojects {
     cloudstream {
         setRepo(
             System.getenv("GITHUB_REPOSITORY")
-                ?: "https://github.com/yourname/your-repo"
+                ?: "https://github.com/moviedownload9092-code/openarchive-cloudstream"
         )
     }
 

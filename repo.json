@@ -1,6 +1,6 @@
 {
-  "name": "My CloudStream Repo",
-  "description": "Open Archive — Internet Archive public-domain catalog",
+  "name": "Open Archive — CloudStream Repo",
+  "description": "Internet Archive public-domain catalog for CloudStream",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/moviedownload9092-code/openarchive-cloudstream/builds/plugins.json"

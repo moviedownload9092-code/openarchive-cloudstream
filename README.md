@@ -68,14 +68,14 @@ GITHUB_REPOSITORY=moviedownload9092-code/openarchive-cloudstream ./gradlew make 
 # .cs3 files + plugins.json ko builds branch mein push karo
 ```
 
-### 3. repo.json update karo
+### 3. repo.json
 
-Root ke `repo.json` mein `yourname/your-repo` ko apne repo se badlo:
+Repo URL already set hai:
 
 ```json
 {
-  "name": "My CloudStream Repo",
-  "description": "Open Archive — Internet Archive public-domain catalog",
+  "name": "Open Archive — CloudStream Repo",
+  "description": "Internet Archive public-domain catalog for CloudStream",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/moviedownload9092-code/openarchive-cloudstream/builds/plugins.json"
@@ -83,7 +83,7 @@ Root ke `repo.json` mein `yourname/your-repo` ko apne repo se badlo:
 }
 ```
 
-Commit + push.
+Agar repo rename karo to `pluginLists` ka URL update karke commit + push karo.
 
 ### 4. CloudStream mein add karo
 
