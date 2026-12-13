@@ -1,0 +1,8 @@
+{
+  "name": "Open Archive — CloudStream Repo (CDN)",
+  "description": "Internet Archive public-domain catalog for CloudStream",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://cdn.jsdelivr.net/gh/moviedownload9092-code/openarchive-cloudstream@main/cdn/plugins.json"
+  ]
+}
