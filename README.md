@@ -46,7 +46,7 @@ git init
 git add .
 git commit -m "Open Archive plugin"
 git branch -M main
-git remote add origin https://github.com/USER/REPO.git
+git remote add origin https://github.com/moviedownload9092-code/openarchive-cloudstream.git
 git push -u origin main
 ```
 
@@ -64,7 +64,7 @@ URL `GITHUB_REPOSITORY` se automatic banta hai, isliye `setRepo()` edit karne ki
 Manual build chahiye to:
 
 ```bash
-GITHUB_REPOSITORY=USER/REPO ./gradlew make makePluginsJson
+GITHUB_REPOSITORY=moviedownload9092-code/openarchive-cloudstream ./gradlew make makePluginsJson
 # .cs3 files + plugins.json ko builds branch mein push karo
 ```
 
@@ -78,7 +78,7 @@ Root ke `repo.json` mein `yourname/your-repo` ko apne repo se badlo:
   "description": "Open Archive — Internet Archive public-domain catalog",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/USER/REPO/builds/plugins.json"
+    "https://raw.githubusercontent.com/moviedownload9092-code/openarchive-cloudstream/builds/plugins.json"
   ]
 }
 ```
@@ -90,7 +90,7 @@ Commit + push.
 Settings → Plugins → Add repository:
 
 ```text
-https://raw.githubusercontent.com/USER/REPO/main/repo.json
+https://raw.githubusercontent.com/moviedownload9092-code/openarchive-cloudstream/main/repo.json
 ```
 
 Plugin install karo → Providers mein **Open Archive** dikhega.
